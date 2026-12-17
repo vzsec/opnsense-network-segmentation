@@ -1,0 +1,27 @@
+# Environment and secret files
+.env
+.env.*
+*.env
+
+# Keys and certificates
+*.key
+*.pem
+*.p12
+*.pfx
+
+# OPNsense configuration backups
+config.xml
+config-*.xml
+
+# WireGuard configurations
+wg*.conf
+
+# Backup files
+*.bak
+*.backup
+
+# OS and editor files
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
